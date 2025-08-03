@@ -1,0 +1,12 @@
+D:\X-ClanTasks\Task01\X-Clan.Web\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\X-ClanTasks\Task01\X-Clan.Web\Domain\bin\Debug\net8.0\Domain.dll
+D:\X-ClanTasks\Task01\X-Clan.Web\Domain\bin\Debug\net8.0\Domain.pdb
+D:\X-ClanTasks\Task01\X-Clan.Web\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\X-ClanTasks\Task01\X-Clan.Web\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\X-ClanTasks\Task01\X-Clan.Web\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\X-ClanTasks\Task01\X-Clan.Web\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\X-ClanTasks\Task01\X-Clan.Web\Domain\obj\Debug\net8.0\Domain.dll
+D:\X-ClanTasks\Task01\X-Clan.Web\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\X-ClanTasks\Task01\X-Clan.Web\Domain\obj\Debug\net8.0\Domain.pdb
+D:\X-ClanTasks\Task01\X-Clan.Web\Domain\obj\Debug\net8.0\ref\Domain.dll
+D:\X-ClanTasks\Task01\X-Clan.Web\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache

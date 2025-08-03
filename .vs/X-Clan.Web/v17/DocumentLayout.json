@@ -1,0 +1,618 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3385B332-B001-4B29-A70E-E55E98AB9F05}|PresentationLayer\\PresentationLayer.csproj|d:\\x-clantasks\\task01\\x-clan.web\\presentationlayer\\planscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3385B332-B001-4B29-A70E-E55E98AB9F05}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\planscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{404A593F-E880-41AE-8171-0A97FF7DAC8D}|X-Clan.Web\\X-Clan.Web.csproj|d:\\x-clantasks\\task01\\x-clan.web\\x-clan.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{404A593F-E880-41AE-8171-0A97FF7DAC8D}|X-Clan.Web\\X-Clan.Web.csproj|solutionrelative:x-clan.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3385B332-B001-4B29-A70E-E55E98AB9F05}|PresentationLayer\\PresentationLayer.csproj|d:\\x-clantasks\\task01\\x-clan.web\\presentationlayer\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3385B332-B001-4B29-A70E-E55E98AB9F05}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{404A593F-E880-41AE-8171-0A97FF7DAC8D}|X-Clan.Web\\X-Clan.Web.csproj|d:\\x-clantasks\\task01\\x-clan.web\\x-clan.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{404A593F-E880-41AE-8171-0A97FF7DAC8D}|X-Clan.Web\\X-Clan.Web.csproj|solutionrelative:x-clan.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|d:\\x-clantasks\\task01\\x-clan.web\\shared\\dtos\\identitydtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\identitydtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|d:\\x-clantasks\\task01\\x-clan.web\\shared\\dtos\\identitydtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\identitydtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|d:\\x-clantasks\\task01\\x-clan.web\\shared\\dtos\\identitydtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\identitydtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Persistence\\Migrations\\20250803035704_Identity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Persistence\\Migrations\\20250803035704_Identity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4ACBD2D-B25F-4A90-B3A3-4F7D21113C4C}|Persistence\\Persistence.csproj|d:\\x-clantasks\\task01\\x-clan.web\\persistence\\identity\\identitycontext\\identityappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4ACBD2D-B25F-4A90-B3A3-4F7D21113C4C}|Persistence\\Persistence.csproj|solutionrelative:persistence\\identity\\identitycontext\\identityappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EE14800-20CB-4D24-9548-17CB5199F3EE}|Domain\\Domain.csproj|d:\\x-clantasks\\task01\\x-clan.web\\domain\\models\\identity\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EE14800-20CB-4D24-9548-17CB5199F3EE}|Domain\\Domain.csproj|solutionrelative:domain\\models\\identity\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3385B332-B001-4B29-A70E-E55E98AB9F05}|PresentationLayer\\PresentationLayer.csproj|d:\\x-clantasks\\task01\\x-clan.web\\presentationlayer\\subscriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3385B332-B001-4B29-A70E-E55E98AB9F05}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\subscriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3385B332-B001-4B29-A70E-E55E98AB9F05}|PresentationLayer\\PresentationLayer.csproj|d:\\x-clantasks\\task01\\x-clan.web\\presentationlayer\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3385B332-B001-4B29-A70E-E55E98AB9F05}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|d:\\x-clantasks\\task01\\x-clan.web\\shared\\dtos\\subscriptiondtos\\createsubscriptiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\subscriptiondtos\\createsubscriptiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|d:\\x-clantasks\\task01\\x-clan.web\\shared\\dtos\\paymentdtos\\createpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\paymentdtos\\createpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|d:\\x-clantasks\\task01\\x-clan.web\\shared\\dtos\\plandtos\\createplandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\plandtos\\createplandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4ACBD2D-B25F-4A90-B3A3-4F7D21113C4C}|Persistence\\Persistence.csproj|d:\\x-clantasks\\task01\\x-clan.web\\persistence\\repository\\subscriptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4ACBD2D-B25F-4A90-B3A3-4F7D21113C4C}|Persistence\\Persistence.csproj|solutionrelative:persistence\\repository\\subscriptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4ACBD2D-B25F-4A90-B3A3-4F7D21113C4C}|Persistence\\Persistence.csproj|d:\\x-clantasks\\task01\\x-clan.web\\persistence\\repository\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4ACBD2D-B25F-4A90-B3A3-4F7D21113C4C}|Persistence\\Persistence.csproj|solutionrelative:persistence\\repository\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37279104-2AE4-4839-A02A-E8667293BC26}|ServiceImplementaion\\ServiceImplementation.csproj|d:\\x-clantasks\\task01\\x-clan.web\\serviceimplementaion\\subscriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37279104-2AE4-4839-A02A-E8667293BC26}|ServiceImplementaion\\ServiceImplementation.csproj|solutionrelative:serviceimplementaion\\subscriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37279104-2AE4-4839-A02A-E8667293BC26}|ServiceImplementaion\\ServiceImplementation.csproj|d:\\x-clantasks\\task01\\x-clan.web\\serviceimplementaion\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37279104-2AE4-4839-A02A-E8667293BC26}|ServiceImplementaion\\ServiceImplementation.csproj|solutionrelative:serviceimplementaion\\paymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F624BD33-C2A3-49BC-88A2-447DEA7199A4}|ServiceAbstraction\\ServiceAbstraction.csproj|d:\\x-clantasks\\task01\\x-clan.web\\serviceabstraction\\isubscriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F624BD33-C2A3-49BC-88A2-447DEA7199A4}|ServiceAbstraction\\ServiceAbstraction.csproj|solutionrelative:serviceabstraction\\isubscriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F624BD33-C2A3-49BC-88A2-447DEA7199A4}|ServiceAbstraction\\ServiceAbstraction.csproj|d:\\x-clantasks\\task01\\x-clan.web\\serviceabstraction\\ipaymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F624BD33-C2A3-49BC-88A2-447DEA7199A4}|ServiceAbstraction\\ServiceAbstraction.csproj|solutionrelative:serviceabstraction\\ipaymentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EE14800-20CB-4D24-9548-17CB5199F3EE}|Domain\\Domain.csproj|d:\\x-clantasks\\task01\\x-clan.web\\domain\\models\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EE14800-20CB-4D24-9548-17CB5199F3EE}|Domain\\Domain.csproj|solutionrelative:domain\\models\\subscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EE14800-20CB-4D24-9548-17CB5199F3EE}|Domain\\Domain.csproj|d:\\x-clantasks\\task01\\x-clan.web\\domain\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EE14800-20CB-4D24-9548-17CB5199F3EE}|Domain\\Domain.csproj|solutionrelative:domain\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EE14800-20CB-4D24-9548-17CB5199F3EE}|Domain\\Domain.csproj|d:\\x-clantasks\\task01\\x-clan.web\\domain\\contract\\ipaymentrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EE14800-20CB-4D24-9548-17CB5199F3EE}|Domain\\Domain.csproj|solutionrelative:domain\\contract\\ipaymentrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|d:\\x-clantasks\\task01\\x-clan.web\\shared\\dtos\\paymentdtos\\paymentdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\paymentdtos\\paymentdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|d:\\x-clantasks\\task01\\x-clan.web\\shared\\dtos\\paymentdtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\paymentdtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|d:\\x-clantasks\\task01\\x-clan.web\\shared\\enums\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|solutionrelative:shared\\enums\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EE14800-20CB-4D24-9548-17CB5199F3EE}|Domain\\Domain.csproj|d:\\x-clantasks\\task01\\x-clan.web\\domain\\enums\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EE14800-20CB-4D24-9548-17CB5199F3EE}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\route backend\\API\\Session0\\E-Commerce.Web\\PresentationLayer\\Controllers\\ApiBaseController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|d:\\x-clantasks\\task01\\x-clan.web\\shared\\dtos\\subscriptiondtos\\updatesubscriptiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\subscriptiondtos\\updatesubscriptiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|d:\\x-clantasks\\task01\\x-clan.web\\shared\\dtos\\subscriptiondtos\\subscriptiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\subscriptiondtos\\subscriptiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|d:\\x-clantasks\\task01\\x-clan.web\\shared\\dtos\\subscriptiondtos\\subscriptiondetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65BBEC32-C8F8-4C4C-967B-9263E5D2DFFE}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\subscriptiondtos\\subscriptiondetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4ACBD2D-B25F-4A90-B3A3-4F7D21113C4C}|Persistence\\Persistence.csproj|d:\\x-clantasks\\task01\\x-clan.web\\persistence\\data\\migerations\\20250803013559_editetablepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4ACBD2D-B25F-4A90-B3A3-4F7D21113C4C}|Persistence\\Persistence.csproj|solutionrelative:persistence\\data\\migerations\\20250803013559_editetablepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 482,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\X-Clan.Web\\Program.cs",
+              "RelativeDocumentMoniker": "X-Clan.Web\\Program.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\X-Clan.Web\\Program.cs",
+              "RelativeToolTip": "X-Clan.Web\\Program.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAmwE8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T21:57:23.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250803035704_Identity.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Persistence\\Migrations\\20250803035704_Identity.cs",
+              "RelativeDocumentMoniker": "Persistence\\Migrations\\20250803035704_Identity.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Persistence\\Migrations\\20250803035704_Identity.cs",
+              "RelativeToolTip": "Persistence\\Migrations\\20250803035704_Identity.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwBwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T03:57:05.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\X-Clan.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "X-Clan.Web\\appsettings.json",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\X-Clan.Web\\appsettings.json",
+              "RelativeToolTip": "X-Clan.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T03:49:36.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\IdentityDtos\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\IdentityDtos\\AuthResponseDto.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\IdentityDtos\\AuthResponseDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\IdentityDtos\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T04:09:02.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlansController.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\PresentationLayer\\PlansController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\PlansController.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\PresentationLayer\\PlansController.cs",
+              "RelativeToolTip": "PresentationLayer\\PlansController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAtwCYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:38:00.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\IdentityDtos\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\IdentityDtos\\LoginDto.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\IdentityDtos\\LoginDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\IdentityDtos\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T04:07:55.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\IdentityDtos\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\IdentityDtos\\RegisterDto.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\IdentityDtos\\RegisterDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\IdentityDtos\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T04:08:28.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\PresentationLayer\\AuthController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\AuthController.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\PresentationLayer\\AuthController.cs",
+              "RelativeToolTip": "PresentationLayer\\AuthController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T04:10:59.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IdentityAppDbContext.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Persistence\\Identity\\IdentityContext\\IdentityAppDbContext.cs",
+              "RelativeDocumentMoniker": "Persistence\\Identity\\IdentityContext\\IdentityAppDbContext.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Persistence\\Identity\\IdentityContext\\IdentityAppDbContext.cs",
+              "RelativeToolTip": "Persistence\\Identity\\IdentityContext\\IdentityAppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T03:34:32.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateSubscriptionDto.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\SubscriptionDtos\\CreateSubscriptionDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\SubscriptionDtos\\CreateSubscriptionDto.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\SubscriptionDtos\\CreateSubscriptionDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\SubscriptionDtos\\CreateSubscriptionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T20:59:08.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreatePaymentDto.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\PaymentDtos\\CreatePaymentDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\PaymentDtos\\CreatePaymentDto.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\PaymentDtos\\CreatePaymentDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\PaymentDtos\\CreatePaymentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:18:19.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Domain\\Models\\Identity\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Identity\\ApplicationUser.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Domain\\Models\\Identity\\ApplicationUser.cs",
+              "RelativeToolTip": "Domain\\Models\\Identity\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T03:38:59.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\PresentationLayer\\PaymentController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\PaymentController.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\PresentationLayer\\PaymentController.cs",
+              "RelativeToolTip": "PresentationLayer\\PaymentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:46:18.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SubscriptionController.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\PresentationLayer\\SubscriptionController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\SubscriptionController.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\PresentationLayer\\SubscriptionController.cs",
+              "RelativeToolTip": "PresentationLayer\\SubscriptionController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAgwBoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T21:53:17.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreatePlanDto.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\PlanDtos\\CreatePlanDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\PlanDtos\\CreatePlanDto.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\PlanDtos\\CreatePlanDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\PlanDtos\\CreatePlanDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T20:58:17.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SubscriptionRepository.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Persistence\\Repository\\SubscriptionRepository.cs",
+              "RelativeDocumentMoniker": "Persistence\\Repository\\SubscriptionRepository.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Persistence\\Repository\\SubscriptionRepository.cs",
+              "RelativeToolTip": "Persistence\\Repository\\SubscriptionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T21:27:48.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Persistence\\Repository\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "Persistence\\Repository\\PaymentRepository.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Persistence\\Repository\\PaymentRepository.cs",
+              "RelativeToolTip": "Persistence\\Repository\\PaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwBsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:10:52.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SubscriptionService.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\ServiceImplementaion\\SubscriptionService.cs",
+              "RelativeDocumentMoniker": "ServiceImplementaion\\SubscriptionService.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\ServiceImplementaion\\SubscriptionService.cs",
+              "RelativeToolTip": "ServiceImplementaion\\SubscriptionService.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAgwHMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T21:06:27.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaymentServices.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\ServiceImplementaion\\PaymentServices.cs",
+              "RelativeDocumentMoniker": "ServiceImplementaion\\PaymentServices.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\ServiceImplementaion\\PaymentServices.cs",
+              "RelativeToolTip": "ServiceImplementaion\\PaymentServices.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAgwFUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:25:57.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ISubscriptionService.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\ServiceAbstraction\\ISubscriptionService.cs",
+              "RelativeDocumentMoniker": "ServiceAbstraction\\ISubscriptionService.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\ServiceAbstraction\\ISubscriptionService.cs",
+              "RelativeToolTip": "ServiceAbstraction\\ISubscriptionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T21:02:11.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IPaymentServices.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\ServiceAbstraction\\IPaymentServices.cs",
+              "RelativeDocumentMoniker": "ServiceAbstraction\\IPaymentServices.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\ServiceAbstraction\\IPaymentServices.cs",
+              "RelativeToolTip": "ServiceAbstraction\\IPaymentServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:16:32.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Subscription.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Domain\\Models\\Subscription.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Subscription.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Domain\\Models\\Subscription.cs",
+              "RelativeToolTip": "Domain\\Models\\Subscription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T20:56:25.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Domain\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Payment.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Domain\\Models\\Payment.cs",
+              "RelativeToolTip": "Domain\\Models\\Payment.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:03:10.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IPaymentRepository .cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Domain\\Contract\\IPaymentRepository .cs",
+              "RelativeDocumentMoniker": "Domain\\Contract\\IPaymentRepository .cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Domain\\Contract\\IPaymentRepository .cs",
+              "RelativeToolTip": "Domain\\Contract\\IPaymentRepository .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:10:11.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PaymentDetailsDto.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\PaymentDtos\\PaymentDetailsDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\PaymentDtos\\PaymentDetailsDto.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\PaymentDtos\\PaymentDetailsDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\PaymentDtos\\PaymentDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:20:50.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PaymentDto.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\PaymentDtos\\PaymentDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\PaymentDtos\\PaymentDto.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\PaymentDtos\\PaymentDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\PaymentDtos\\PaymentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:18:53.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20250803013559_EditeTablePayment.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Persistence\\Data\\Migerations\\20250803013559_EditeTablePayment.cs",
+              "RelativeDocumentMoniker": "Persistence\\Data\\Migerations\\20250803013559_EditeTablePayment.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Persistence\\Data\\Migerations\\20250803013559_EditeTablePayment.cs",
+              "RelativeToolTip": "Persistence\\Data\\Migerations\\20250803013559_EditeTablePayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:35:59.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Status.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\Enums\\Status.cs",
+              "RelativeDocumentMoniker": "Shared\\Enums\\Status.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\Enums\\Status.cs",
+              "RelativeToolTip": "Shared\\Enums\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:19:30.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Status.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Domain\\Enums\\Status.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\Status.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Domain\\Enums\\Status.cs",
+              "RelativeToolTip": "Domain\\Enums\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:06:53.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ApiBaseController.cs",
+              "DocumentMoniker": "D:\\route backend\\API\\Session0\\E-Commerce.Web\\PresentationLayer\\Controllers\\ApiBaseController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\route backend\\API\\Session0\\E-Commerce.Web\\PresentationLayer\\Controllers\\ApiBaseController.cs",
+              "ToolTip": "D:\\route backend\\API\\Session0\\E-Commerce.Web\\PresentationLayer\\Controllers\\ApiBaseController.cs",
+              "RelativeToolTip": "..\\..\\..\\route backend\\API\\Session0\\E-Commerce.Web\\PresentationLayer\\Controllers\\ApiBaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T01:01:30.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SubscriptionDto.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\SubscriptionDtos\\SubscriptionDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\SubscriptionDtos\\SubscriptionDto.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\SubscriptionDtos\\SubscriptionDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\SubscriptionDtos\\SubscriptionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T20:59:44.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateSubscriptionDto.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\SubscriptionDtos\\UpdateSubscriptionDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\SubscriptionDtos\\UpdateSubscriptionDto.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\SubscriptionDtos\\UpdateSubscriptionDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\SubscriptionDtos\\UpdateSubscriptionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T21:04:36.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SubscriptionDetailsDto.cs",
+              "DocumentMoniker": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\SubscriptionDtos\\SubscriptionDetailsDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOs\\SubscriptionDtos\\SubscriptionDetailsDto.cs",
+              "ToolTip": "D:\\X-ClanTasks\\Task01\\X-Clan.Web\\Shared\\DTOs\\SubscriptionDtos\\SubscriptionDetailsDto.cs",
+              "RelativeToolTip": "Shared\\DTOs\\SubscriptionDtos\\SubscriptionDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T21:03:53.379Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 272,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 272,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 90,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

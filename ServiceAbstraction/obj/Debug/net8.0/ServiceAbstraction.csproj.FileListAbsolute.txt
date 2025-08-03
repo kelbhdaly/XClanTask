@@ -1,0 +1,15 @@
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\bin\Debug\net8.0\ServiceAbstraction.deps.json
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\bin\Debug\net8.0\ServiceAbstraction.dll
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\bin\Debug\net8.0\ServiceAbstraction.pdb
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\bin\Debug\net8.0\Shared.dll
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\bin\Debug\net8.0\Shared.pdb
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\obj\Debug\net8.0\ServiceAbstraction.csproj.AssemblyReference.cache
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\obj\Debug\net8.0\ServiceAbstraction.GeneratedMSBuildEditorConfig.editorconfig
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\obj\Debug\net8.0\ServiceAbstraction.AssemblyInfoInputs.cache
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\obj\Debug\net8.0\ServiceAbstraction.AssemblyInfo.cs
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\obj\Debug\net8.0\ServiceAbstraction.csproj.CoreCompileInputs.cache
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\obj\Debug\net8.0\ServiceA.44E702FF.Up2Date
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\obj\Debug\net8.0\ServiceAbstraction.dll
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\obj\Debug\net8.0\refint\ServiceAbstraction.dll
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\obj\Debug\net8.0\ServiceAbstraction.pdb
+D:\X-ClanTasks\Task01\X-Clan.Web\ServiceAbstraction\obj\Debug\net8.0\ref\ServiceAbstraction.dll

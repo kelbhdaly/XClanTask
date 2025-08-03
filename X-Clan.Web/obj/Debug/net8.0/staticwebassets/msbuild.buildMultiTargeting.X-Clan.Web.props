@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\X-Clan.Web.props" />
+</Project>

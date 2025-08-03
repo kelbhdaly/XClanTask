@@ -1,0 +1,6 @@
+@X_Clan.Web_HostAddress = http://localhost:5260
+
+GET {{X_Clan.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
